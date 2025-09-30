@@ -1,0 +1,19 @@
+# =========================
+# Python compiled files & cache
+# =========================
+__pycache__/        # Python bytecode cache
+*.pyc               # Compiled Python files
+*.pyo               # Optimized Python files
+*.pyd               # Windows Python DLLs
+
+# =========================
+# Virtual environments & env files
+# =========================
+venv/               # Local virtual environment
+.venv/              # Another common virtual environment name
+
+
+# =========================
+# VS Code editor settings
+# =========================
+.vscode/            # User/editor specific settings
